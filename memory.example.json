@@ -1,0 +1,29 @@
+{
+    "user_profile": {
+        "name": "User",
+        "preferred_wifi": ""
+    },
+    "custom_macros": {
+        "work mode": [
+            "open wifi and connect to any connectible network",
+            "open chrome"
+        ],
+        "chill mode": [
+            "volume 50",
+            "open spotify"
+        ],
+        "good night": [
+            "mute",
+            "lock pc"
+        ]
+    },
+    "wifi_vault": {},
+    "app_aliases": {
+        "browser": "chrome",
+        "editor": "code",
+        "music": "spotify",
+        "calc": "calculator",
+        "files": "explorer"
+    },
+    "custom_phrases": {}
+}

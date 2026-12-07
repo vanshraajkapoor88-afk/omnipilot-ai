@@ -1,0 +1,30 @@
+# Secrets & Personal Configuration
+config.json
+memory.json
+
+# Runtime Logs, PIDs & Crash Dumps
+*.pid
+*.log
+crash_debug.txt
+gui_error.log
+
+# User Media & Generated Runtime Folders
+screenshots/
+wallpapers/
+
+# Scratch / Local Test Scripts
+test_uia.ps1
+
+# Python Bytecode & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
